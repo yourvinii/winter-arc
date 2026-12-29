@@ -7,6 +7,7 @@ dotenv.config();
 const startServer = async () => {
   try {
     await connectDB();
+    console.log("DB isn't working")
     app.listen(8080, () => {
       console.log("Server is running on http://localhost:8080");
     });
